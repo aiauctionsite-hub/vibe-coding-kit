@@ -1,0 +1,29 @@
+# 바이브코딩 실전 키트
+
+『AI 바이브코딩으로 완벽한 프로그램 만들기』에 나오는 규칙·기법을 **그대로 가져다 쓰는 실물 파일**로 정리한 키트다.
+책이 "왜·무엇을"이라면, 이 키트는 "복사해서 시작하는 것"이다.
+
+## 구성
+
+| 파일/폴더 | 무엇 | 책 연결 |
+|---|---|---|
+| `templates/CLAUDE.md.template` | 프로젝트 헌법(규칙 파일) 템플릿 | #1 AI 업무 노트 · 실전자료집 §1·§6 |
+| `templates/AGENT.md.template` | 에이전트 운영 규칙 템플릿 | 운영편① 거버넌스 |
+| `templates/spec.md.template` | 기능 명세(설계도) 템플릿 | #2 설계도 먼저 |
+| `templates/HANDOFF.md.template` | 세션 인계서 템플릿(5칸) | 운영편① 핸드오프 |
+| `.claude/skills/readback/` | **복명복창** — 지시를 이해한 대로 되말하고 시작 | 4장 습관 5 |
+| `.claude/skills/deploy-verify/` | 배포 후 실제 결과 확인 체크 | #8 · 9장 |
+| `.claude/skills/find-counterexamples/` | 반대의 경우(반례) 찾기 | #7 |
+| `.claude/skills/safe-cleanup/` | 위험 작업 전 백업·dry-run 가드 | #9 |
+| `.claude/skills/handoff/` | 인계서 자동 작성 | #2 · 운영편① |
+| `scripts/new-vibe-project.ps1` | 새 프로젝트 뼈대 생성(윈도우) — 산출물 폴더(docs/기획~운영)·폴더별 README·memory.md까지 | 도구편① §7 · 실전자료집 §0 |
+
+## 쓰는 법
+
+1. **새 프로젝트 시작**: `scripts/new-vibe-project.ps1 -Name 내앱이름` 을 실행하면
+   헌법·명세·인계 템플릿과 스킬이 깔린 프로젝트 폴더가 만들어진다.
+2. **기존 프로젝트에 추가**: `templates/`의 템플릿에서 `[대괄호]`를 채워 프로젝트 루트에 두고,
+   `.claude/skills/`를 프로젝트의 `.claude/skills/`로 복사한다.
+3. 스킬은 Claude Code에서 자동 발동하거나 `/readback` 처럼 직접 부른다.
+
+> 책의 한 줄 — 코드는 AI가 짠다. 당신이 챙길 것은 **규칙(헌법)·설계도·합격 기준·확인**이다.
