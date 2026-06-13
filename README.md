@@ -1,6 +1,16 @@
-# 바이브코딩 실전 키트
+<p align="center">
+  <img src="cover.png" alt="AI 바이브코딩으로 완벽한 프로그램 만들기" width="360">
+</p>
 
-『AI 바이브코딩으로 완벽한 프로그램 만들기』에 나오는 규칙·기법을 **그대로 가져다 쓰는 실물 파일**로 정리한 키트다.
+<h1 align="center">바이브코딩 실전 키트</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License">
+  <img src="https://img.shields.io/badge/made%20with-Claude%20Code-CC7B57" alt="Made with Claude Code">
+  <a href="https://aiauction.site"><img src="https://img.shields.io/badge/site-aiauction.site-1f2937" alt="aiauction.site"></a>
+</p>
+
+『**AI 바이브코딩으로 완벽한 프로그램 만들기**』(권익성 지음)에 나오는 규칙·기법을 **그대로 가져다 쓰는 실물 파일**로 정리한 키트다.
 책이 "왜·무엇을"이라면, 이 키트는 "복사해서 시작하는 것"이다.
 
 ## 구성
@@ -27,3 +37,12 @@
 3. 스킬은 Claude Code에서 자동 발동하거나 `/readback` 처럼 직접 부른다.
 
 > 책의 한 줄 — 코드는 AI가 짠다. 당신이 챙길 것은 **규칙(헌법)·설계도·합격 기준·확인**이다.
+
+## 책
+
+이 키트는 단행본 『**AI 바이브코딩으로 완벽한 프로그램 만들기**』의 부록입니다.
+**개발자가 아니라도, 어떤 프로그램도 만들 수 있어요** — 부동산 경매 플랫폼([aiauction.site](https://aiauction.site))을 1인 + AI로 처음부터 구축한 경험을, 비개발자도 따라 할 수 있게 정리한 책입니다.
+
+## 라이선스
+
+[MIT](LICENSE) © 2026 권익성 · [aiauction.site](https://aiauction.site) — 자유롭게 복사·수정·사용하세요.
