@@ -10,6 +10,8 @@
   <a href="https://aiauction.site"><img src="https://img.shields.io/badge/site-aiauction.site-1f2937" alt="aiauction.site"></a>
 </p>
 
+<p align="center"><b>한국어</b> · <a href="README.en.md">English</a></p>
+
 『**AI 바이브코딩으로 완벽한 프로그램 만들기**』(권익성 지음)에 나오는 규칙·기법을 **그대로 가져다 쓰는 실물 파일**로 정리한 키트다.
 책이 "왜·무엇을"이라면, 이 키트는 "복사해서 시작하는 것"이다.
 
@@ -35,6 +37,16 @@
 2. **기존 프로젝트에 추가**: `templates/`의 템플릿에서 `[대괄호]`를 채워 프로젝트 루트에 두고,
    `.claude/skills/`를 프로젝트의 `.claude/skills/`로 복사한다.
 3. 스킬은 Claude Code에서 자동 발동하거나 `/readback` 처럼 직접 부른다.
+
+## 미리보기
+
+**① 한 줄로 프로젝트 뼈대 생성** — `new-vibe-project.ps1`
+
+![새 프로젝트 생성](media/demo-new-project.png)
+
+**② 위험한 지시는 '바로 실행' 대신 '되묻기'로** — 복명복창 스킬(`/readback`)
+
+![복명복창 스킬](media/demo-readback.png)
 
 > 책의 한 줄 — 코드는 AI가 짠다. 당신이 챙길 것은 **규칙(헌법)·설계도·합격 기준·확인**이다.
 
